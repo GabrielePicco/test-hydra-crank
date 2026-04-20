@@ -1,6 +1,6 @@
-# test-crank
+# test-hydra-crank
 
-Devnet smoke test for Hydra: schedules a crank that calls `increment` on
+Devnet smoke test for [Hydra](https://github.com/magicblock-labs/hydra): schedules a crank that calls `increment` on
 Magicblock's `anchor-counter` program (`852a53jomx7dGmkpbFPGXNJymRxywo3WsH1vusNASJRr`)
 every ~5 seconds for 5 runs.
 
