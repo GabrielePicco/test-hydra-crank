@@ -1,0 +1,36 @@
+[package]
+name = "test-crank"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "test-crank"
+path = "src/main.rs"
+
+[[bin]]
+name = "close-crank"
+path = "src/close.rs"
+
+[[bin]]
+name = "sim-trigger"
+path = "src/sim.rs"
+
+[dependencies]
+hydra-api = { version = "0.1.0", features = ["client"] }
+
+anyhow = "1"
+serde_json = "1"
+
+solana-client = "=4.0.0-beta.7"
+solana-rpc-client-api = "=4.0.0-beta.7"
+
+solana-pubkey = "4"
+solana-instruction = "3"
+solana-keypair = "3.1"
+solana-message = "3.1"
+solana-signer = "3"
+solana-transaction = "3.1"
+solana-commitment-config = "3.1"
+solana-system-interface = { version = "2.0", features = ["bincode"] }
+
